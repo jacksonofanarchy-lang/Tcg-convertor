@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="manifest" href="manifest.json">
+  <title>TCG Auto Converter</title>
+</head>
+<body>
+  <h1>TCG Auto Converter</h1>
+  <p>Uploader une image pour conversion.</p>
+  <input type="file" id="upload">
+  <img id="preview" style="max-width:300px;display:block;margin-top:20px;"/>
+  <script>
+    const input = document.getElementById('upload');
+    const preview = document.getElementById('preview');
+    input.onchange = e => {
+      const file = e.target.files[0];
+      preview.src = URL.createObjectURL(file);
+    };
+  </script>
+</body>
+</html>

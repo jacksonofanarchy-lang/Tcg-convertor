@@ -1,0 +1,14 @@
+
+{
+  "name": "TCG Auto Converter",
+  "short_name": "TCGConvert",
+  "start_url": "index.html",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
